@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste LotoFácil</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: linear-gradient(135deg, #7B2CBF 0%, #5A1E87 100%);
+      color: white;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .estrategias-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .estrategia-card {
+      background: white;
+      color: #333;
+      padding: 1.5rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .estrategia-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .btn-gerar {
+      background: linear-gradient(135deg, #7B2CBF, #5A1E87);
+      color: white;
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .btn-gerar:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(123, 44, 191, 0.4);
+    }
+
+    .status {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🎲 LotoFácil Estratégica - TESTE</h1>
+
+    <div class="status">
+      <h3>✅ Sistema Funcionando!</h3>
+      <p>Paleta de cores Lotofácil aplicada com sucesso</p>
+    </div>
+
+    <div class="estrategias-grid">
+      <div class="estrategia-card">
+        <h3>Poder das Repetidas</h3>
+        <p>Utiliza números que saíram no último concurso.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Equilíbrio Par/Ímpar</h3>
+        <p>Mantém proporção ideal entre pares e ímpares.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Números Atrasados</h3>
+        <p>Prioriza dezenas há mais tempo sem sair.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Sequências Inteligentes</h3>
+        <p>Evita sequências lógicas e padrões lineares.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Divisão por Colunas</h3>
+        <p>Distribui números pelas 5 colunas do volante.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Frequência Histórica</h3>
+        <p>Combina números quentes e frios.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Matemática dos Finais</h3>
+        <p>Analisa terminações dos números para distribuição equilibrada.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Frequência Mensal</h3>
+        <p>Análise dos números do mês anterior usando dados oficiais.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Análise do Tira Cinco</h3>
+        <p>Remove os 5 números menos sorteados dos últimos 5 meses.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+
+      <div class="estrategia-card">
+        <h3>Bingo da Caixa</h3>
+        <p>Analisa possibilidades reais para máxima assertividade.</p>
+        <button class="btn-gerar" onclick="alert('Estratégia funcionando!')">Gerar 10 Jogos</button>
+      </div>
+    </div>
+
+    <div class="status">
+      <h3>🎨 Paleta de Cores Lotofácil</h3>
+      <p>Roxo Principal: #7B2CBF | Roxo Escuro: #5A1E87</p>
+      <p>Layout responsivo 5x2 mantido | Todas as 10 estratégias implementadas</p>
+    </div>
+  </div>
+
+  <script>
+    console.log('✅ JavaScript carregado com sucesso!');
+    console.log('🎨 Paleta Lotofácil aplicada');
+    console.log('🎯 10 estratégias disponíveis');
+
+    // Simular feedback das estratégias
+    document.querySelectorAll('.btn-gerar').forEach((btn, index) => {
+      btn.addEventListener('click', function () {
+        this.style.background = 'linear-gradient(135deg, #28A745, #20C997)';
+        this.textContent = '✅ Funcionando!';
+        setTimeout(() => {
+          this.style.background = 'linear-gradient(135deg, #7B2CBF, #5A1E87)';
+          this.textContent = 'Gerar 10 Jogos';
+        }, 2000);
+      });
+    });
+  </script>
+</body>
+
+</html>

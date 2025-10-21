@@ -1,0 +1,81 @@
+/* ========== MODAL ESTRATÉGIAS ========== */
+.strategy-info-content h3 {
+  color: #7B2CBF;
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.8rem 0;
+  font-weight: 600;
+}
+
+.strategy-info-content h3:first-child {
+  margin-top: 0;
+}
+
+.strategy-info-content p {
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.strategy-info-content ul {
+  color: #4a5568;
+  margin: 0 0 1rem 1.2rem;
+  padding: 0;
+}
+
+.strategy-info-content li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.strategy-stats {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border: 2px solid #7B2CBF;
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.stat-item:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.stat-value {
+  font-weight: 700;
+  color: #7B2CBF;
+  font-size: 1.1rem;
+}
+
+/* Modal de estratégias responsivo */
+@media (max-width: 768px) {
+  .strategy-info-content {
+    padding: 0.5rem;
+  }
+
+  .strategy-stats {
+    padding: 1rem;
+  }
+
+  .stat-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.6rem 0;
+  }
+
+  .stat-value {
+    margin-top: 0.3rem;
+    font-size: 1rem;
+  }
+}

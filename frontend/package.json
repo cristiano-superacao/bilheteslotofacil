@@ -1,0 +1,31 @@
+{
+  "name": "lotofacil-frontend",
+  "version": "1.0.0",
+  "description": "Frontend da aplicação LotoFácil Estratégica",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --host=127.0.0.1 --open=/index.html --cors --watch=.",
+    "dev": "live-server --port=3000 --host=127.0.0.1 --open=/index.html --cors --watch=. --verbose",
+    "build": "echo 'Frontend não requer build - arquivos estáticos'",
+    "lint": "echo 'Lint não configurado ainda'",
+    "test": "echo 'Testes não configurados ainda'"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": [
+    "lotofacil",
+    "lottery",
+    "frontend",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Cristiano",
+  "license": "MIT",
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

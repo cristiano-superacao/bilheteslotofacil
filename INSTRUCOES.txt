@@ -1,0 +1,30 @@
+UPLOAD PARA GITHUB - PASSO A PASSO
+
+1. ABRIR PAGINA DE UPLOAD:
+   https://github.com/cristiano-superacao/bilheteslotofacil/upload/main
+
+2. SELECIONAR ARQUIVOS:
+   - frontend/index.html
+   - frontend/css/style.css
+   - frontend/css/api-styles.css
+   - frontend/css/strategy-modal.css
+   - frontend/js/script.js
+   - netlify.toml
+   - README.md
+   - .gitignore
+
+3. MENSAGEM DE COMMIT:
+   "feat: Sistema completo LotoFacil com 10 estrategias"
+
+4. CLICAR EM "Commit changes"
+
+DEPLOY NETLIFY:
+
+1. https://app.netlify.com/
+2. New site from Git > GitHub
+3. Selecionar: cristiano-superacao/bilheteslotofacil
+4. Publish directory: frontend
+5. Deploy site
+6. Change site name: bilheteslotofacil
+
+URL FINAL: https://bilheteslotofacil.netlify.app

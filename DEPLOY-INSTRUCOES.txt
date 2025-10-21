@@ -1,0 +1,60 @@
+ATUALIZACAO GITHUB E DEPLOY NETLIFY - PASSO A PASSO
+
+=== PASSO 1: UPLOAD GITHUB ===
+
+1. Pagina aberta: https://github.com/cristiano-superacao/bilheteslotofacil/upload/main
+
+2. Clique em "choose your files" ou arraste os arquivos
+
+3. Selecione TODOS estes 8 arquivos:
+   - frontend/index.html
+   - frontend/css/style.css
+   - frontend/css/api-styles.css
+   - frontend/css/strategy-modal.css
+   - frontend/js/script.js
+   - netlify.toml
+   - README.md
+   - .gitignore
+
+4. Commit message: "update: Sistema LotoFacil atualizado"
+
+5. Clique "Commit changes"
+
+=== PASSO 2: DEPLOY NETLIFY ===
+
+1. Pagina aberta: https://app.netlify.com/
+
+2. Faca login com GitHub (se necessario)
+
+3. Clique "New site from Git"
+
+4. Selecione "GitHub"
+
+5. Escolha repositorio: cristiano-superacao/bilheteslotofacil
+
+6. Configuracoes de build:
+   - Build command: (deixe vazio)
+   - Publish directory: frontend
+
+7. Clique "Deploy site"
+
+8. Apos deploy concluido:
+   - Va em "Site settings"
+   - Clique "Change site name"
+   - Digite: bilheteslotofacil
+   - Save
+
+=== RESULTADO FINAL ===
+
+URL do site: https://bilheteslotofacil.netlify.app
+
+FUNCIONALIDADES:
+- 10 estrategias de apostas da Lotofacil
+- Botoes "Gerar bilhete" funcionando
+- Botoes "Saiba mais" com informacoes detalhadas
+- API oficial da Caixa integrada
+- Design responsivo e cores oficiais
+- Sistema completo de analise e historico
+
+=== ARQUIVOS VERIFICADOS ===
+Todos os 8 arquivos estao prontos para upload!

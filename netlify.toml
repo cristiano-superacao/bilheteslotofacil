@@ -1,0 +1,36 @@
+[build]
+  # Diretório que contém os arquivos para deploy
+  publish = "frontend"
+
+  # Comando de build (não precisamos de build para este projeto)
+  command = "echo 'Deploy direto dos arquivos estáticos'"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+[[redirects]]
+  # Redirecionar todas as rotas para index.html (SPA support)
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
+
+[dev]
+  # Configurações para desenvolvimento local
+  port = 3000
+  publish = "frontend"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Headers = "Origin, X-Requested-With, Content-Type, Accept, Authorization, Cache-Control"
+    Access-Control-Allow-Methods = "GET, POST, OPTIONS, PUT, DELETE"

@@ -1,0 +1,66 @@
+{
+  "name": "lotofacil-estrategica",
+  "version": "1.0.0",
+  "description": "Sistema completo de análise estatística da Lotofácil com API independente",
+  "main": "api/src/app.js",
+  "scripts": {
+    "dev": "concurrently \"npm run api:dev\" \"npm run frontend:dev\"",
+    "start": "npm run api:start",
+    "api:dev": "cd api && npm run dev",
+    "api:start": "cd api && npm start",
+    "api:test": "cd api && npm test",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:start": "cd frontend && npm start",
+    "install:all": "npm install && cd api && npm install && cd ../frontend && npm install",
+    "setup": "npm run install:all && npm run db:setup",
+    "db:setup": "cd api && npm run db:init",
+    "build": "npm run api:build && npm run frontend:build",
+    "api:build": "cd api && npm run build",
+    "frontend:build": "cd frontend && npm run build",
+    "test": "npm run api:test",
+    "lint": "npm run api:lint",
+    "api:lint": "cd api && npm run lint",
+    "clean": "rimraf node_modules api/node_modules frontend/node_modules",
+    "docker:build": "docker build -t lotofacil-estrategica .",
+    "docker:run": "docker run -p 4000:4000 -p 3000:3000 lotofacil-estrategica",
+    "legacy:dev": "nodemon server/index.js",
+    "legacy:start": "node server/index.js",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": ["lotofacil", "loteria", "estatistica", "estrategia", "jogos"],
+  "author": "Cristiano Santos",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "@neondatabase/serverless": "^0.6.0",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "netlify-cli": "^16.9.0",
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5",
+    "@netlify/functions": "^2.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "workspaces": [
+    "api",
+    "frontend"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seu-usuario/lotofacil-estrategica.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seu-usuario/lotofacil-estrategica/issues"
+  },
+  "homepage": "https://github.com/seu-usuario/lotofacil-estrategica#readme"
+}

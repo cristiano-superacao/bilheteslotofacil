@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LotoFácil Estratégica - Teste</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>🎲 LotoFácil Estratégica</h1>
+      <nav>
+        <a href="#inicio">Início</a>
+        <a href="#analises">Análises</a>
+        <a href="#historico">Histórico</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Estratégias -->
+    <section id="analises">
+      <div class="container">
+        <h2>🎲 Estratégias Inteligentes</h2>
+        <p class="lead">Escolha uma das nossas estratégias baseadas em padrões estatísticos da Lotofácil. Cada
+          estratégia gera 10 jogos únicos e otimizados.</p>
+
+        <div class="estrategias-grid">
+          <div class="estrategia-card">
+            <h3>Poder das Repetidas</h3>
+            <p>Utiliza números que saíram no último concurso. 60% dos concursos repetem ao menos 5 números.</p>
+            <button class="btn-gerar" data-strategy="repetidas" onclick="testarBotao('repetidas')">Gerar 10
+              Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Equilíbrio Par/Ímpar</h3>
+            <p>Mantém proporção ideal entre pares e ímpares (7-8 ou 8-7). 85% dos sorteios seguem essa distribuição.</p>
+            <button class="btn-gerar" data-strategy="par-impar" onclick="testarBotao('par-impar')">Gerar 10
+              Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Números Atrasados</h3>
+            <p>Prioriza dezenas que estão há mais tempo sem sair. Princípio da Lei dos Grandes Números.</p>
+            <button class="btn-gerar" data-strategy="atrasados" onclick="testarBotao('atrasados')">Gerar 10
+              Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Sequências Inteligentes</h3>
+            <p>Evita sequências lógicas e padrões lineares que raramente saem juntos.</p>
+            <button class="btn-gerar" data-strategy="sequencias" onclick="testarBotao('sequencias')">Gerar 10
+              Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Divisão por Colunas</h3>
+            <p>Distribui números pelas 5 colunas do volante: (1-5), (6-10), (11-15), (16-20), (21-25).</p>
+            <button class="btn-gerar" data-strategy="colunas" onclick="testarBotao('colunas')">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Frequência Histórica</h3>
+            <p>Combina números quentes e frios: 50% quentes + 30% frios + 20% neutros.</p>
+            <button class="btn-gerar" data-strategy="frequencia" onclick="testarBotao('frequencia')">Gerar 10
+              Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Matemática dos Finais</h3>
+            <p>Analisa terminações dos números (0,1,2...9) para distribuição equilibrada das terminações.</p>
+            <button class="btn-gerar" data-strategy="finais" onclick="testarBotao('finais')">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Frequência Mensal</h3>
+            <p>Análise dos números do mês anterior até o atual usando dados oficiais da Caixa.</p>
+            <button class="btn-gerar" data-strategy="mensal" onclick="testarBotao('mensal')">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Análise do Tira Cinco</h3>
+            <p>Remove os 5 números menos sorteados dos últimos 5 meses e gera 10 jogos únicos.</p>
+            <button class="btn-gerar" data-strategy="tira-cinco" onclick="testarBotao('tira-cinco')">Gerar 10
+              Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Bingo da Caixa</h3>
+            <p>Analisa possibilidades reais e cria jogos com máxima assertividade para acertar 15 pontos.</p>
+            <button class="btn-gerar" data-strategy="bingo" onclick="testarBotao('bingo')">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function testarBotao(strategy) {
+      alert(`Botão ${strategy} funcionando! Em breve implementaremos a geração de jogos.`);
+      console.log('Estratégia clicada:', strategy);
+    }
+
+    console.log('JavaScript carregado com sucesso!');
+    document.addEventListener('DOMContentLoaded', function () {
+      console.log('DOM carregado!');
+    });
+  </script>
+</body>
+
+</html>

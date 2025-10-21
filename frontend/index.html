@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LotoFácil Estratégica</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/api-styles.css">
+  <link rel="stylesheet" href="css/strategy-modal.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>🎲 LotoFácil Estratégica</h1>
+      <nav>
+        <a href="#resultado">Último Resultado</a>
+        <a href="#analises">Análises</a>
+        <a href="#historico">Histórico</a>
+        <a href="#performance">Performance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Último Resultado -->
+    <section id="resultado">
+      <div class="container">
+        <h2>📊 Último Resultado</h2>
+        <div class="resultado-info">
+          <!-- Informações de Premiação do Concurso -->
+          <div class="premiacao-info">
+            <h3>🏆 Premiação do Concurso 3517</h3>
+            <div class="premiacao-container">
+              <div class="premiacao-coluna">
+                <h4>📊 Resultados dos Prêmios</h4>
+                <div class="premiacao-grid">
+                  <div class="premio-item">
+                    <div class="premio-faixa">15 acertos</div>
+                    <div class="premio-ganhadores">Não houve acertador</div>
+                    <div class="premio-valor">Acumulou!</div>
+                  </div>
+                  <div class="premio-item">
+                    <div class="premio-faixa">14 acertos</div>
+                    <div class="premio-ganhadores">232 ganhadores</div>
+                    <div class="premio-valor">R$ 2.112,02</div>
+                  </div>
+                  <div class="premio-item">
+                    <div class="premio-faixa">13 acertos</div>
+                    <div class="premio-ganhadores">7.347 ganhadores</div>
+                    <div class="premio-valor">R$ 35,00</div>
+                  </div>
+                </div>
+              </div>
+              <div class="premiacao-coluna">
+                <h4>💰 Valores e Distribuição</h4>
+                <div class="premiacao-grid">
+                  <div class="premio-item">
+                    <div class="premio-faixa">12 acertos</div>
+                    <div class="premio-ganhadores">84.244 ganhadores</div>
+                    <div class="premio-valor">R$ 14,00</div>
+                  </div>
+                  <div class="premio-item">
+                    <div class="premio-faixa">11 acertos</div>
+                    <div class="premio-ganhadores">463.652 ganhadores</div>
+                    <div class="premio-valor">R$ 7,00</div>
+                  </div>
+                  <div class="premio-item">
+                    <div class="premio-faixa" style="color: #7B2CBF;">Total Arrecadado</div>
+                    <div class="premio-ganhadores"></div>
+                    <div class="premio-valor" style="color: #7B2CBF;">R$ 19.299.577,50</div>
+                  </div>
+                </div>
+              </div>
+              <div class="premiacao-coluna">
+                <h4>🎲 Informações do Concurso</h4>
+                <div class="concurso-info-form">
+                  <div class="form-group">
+                    <label for="concurso-edit">Concurso:</label>
+                    <input type="number" id="concurso-edit" value="3517" min="1">
+                  </div>
+                  <div class="form-group">
+                    <label for="data-concurso-edit">Data do Jogo:</label>
+                    <input type="date" id="data-concurso-edit" placeholder="Escolha a data do sorteio">
+                  </div>
+                  <div class="form-group">
+                    <label for="numeros-edit">Números Sorteados:</label>
+                    <input type="text" id="numeros-edit" value="01,02,03,07,08,11,12,14,17,18,19,20,21,22,24"
+                      placeholder="Ex: 01,02,03,07,08">
+                    <div class="numeros-display" id="numeros-display">
+                      <div class="numero-mini">01</div>
+                      <div class="numero-mini">02</div>
+                      <div class="numero-mini">03</div>
+                      <div class="numero-mini">07</div>
+                      <div class="numero-mini">08</div>
+                      <div class="numero-mini">11</div>
+                      <div class="numero-mini">12</div>
+                      <div class="numero-mini">14</div>
+                      <div class="numero-mini">17</div>
+                      <div class="numero-mini">18</div>
+                      <div class="numero-mini">19</div>
+                      <div class="numero-mini">20</div>
+                      <div class="numero-mini">21</div>
+                      <div class="numero-mini">22</div>
+                      <div class="numero-mini">24</div>
+                    </div>
+                  </div>
+                  <button class="btn-salvar-resultado" onclick="salvarResultadoConcurso()">
+                    💾 Salvar Resultado
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="arrecadacao-total">
+              💰 Arrecadação Total: R$ 19.299.577,50
+            </div>
+            <div class="proximo-concurso">
+              🎯 Estimativa Próximo Concurso: R$ 5.000.000,00
+            </div>
+          </div>
+        </div>
+
+        <!-- Números de Referência -->
+        <div class="numeros-referencia">
+          <h3>🎯 Números de Referência (Últimos 150 Concursos)</h3>
+          <p>Os 9 números mais repetidos nos últimos 150 concursos - usados em todas as estratégias:</p>
+          <div class="numeros-destaque" id="numeros-referencia">
+            <span class="numero">01</span>
+            <span class="numero">02</span>
+            <span class="numero">03</span>
+            <span class="numero">04</span>
+            <span class="numero">05</span>
+            <span class="numero">06</span>
+            <span class="numero">09</span>
+            <span class="numero">13</span>
+            <span class="numero">25</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Estratégias -->
+    <section id="analises">
+      <div class="container">
+        <h2>🎲 Estratégias Inteligentes</h2>
+        <p class="lead">Escolha uma das nossas estratégias baseadas em padrões estatísticos da Lotofácil. Cada
+          estratégia gera 10 jogos únicos e otimizados.</p>
+
+        <div class="estrategias-grid">
+          <div class="estrategia-card">
+            <h3>Poder das Repetidas</h3>
+            <p>Utiliza números que saíram no último concurso. 60% dos concursos repetem ao menos 5 números.</p>
+            <button class="btn-gerar" data-strategy="repetidas">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Equilíbrio Par/Ímpar</h3>
+            <p>Mantém proporção ideal entre pares e ímpares (7-8 ou 8-7). 85% dos sorteios seguem essa distribuição.</p>
+            <button class="btn-gerar" data-strategy="par-impar">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Números Atrasados</h3>
+            <p>Prioriza dezenas que estão há mais tempo sem sair. Princípio da Lei dos Grandes Números.</p>
+            <button class="btn-gerar" data-strategy="atrasados">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Sequências Inteligentes</h3>
+            <p>Evita sequências lógicas e padrões lineares que raramente saem juntos.</p>
+            <button class="btn-gerar" data-strategy="sequencias">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Divisão por Colunas</h3>
+            <p>Distribui números pelas 5 colunas do volante: (1-5), (6-10), (11-15), (16-20), (21-25).</p>
+            <button class="btn-gerar" data-strategy="colunas">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Frequência Histórica</h3>
+            <p>Combina números quentes e frios: 50% quentes + 30% frios + 20% neutros.</p>
+            <button class="btn-gerar" data-strategy="frequencia">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Matemática dos Finais</h3>
+            <p>Analisa terminações dos números (0,1,2...9) para distribuição equilibrada das terminações.</p>
+            <button class="btn-gerar" data-strategy="finais">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Frequência Mensal</h3>
+            <p>Análise dos números do mês anterior até o atual usando dados oficiais da Caixa.</p>
+            <button class="btn-gerar" data-strategy="mensal">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Análise do Tira Cinco</h3>
+            <p>Remove os 5 números menos sorteados dos últimos 5 meses e gera 10 jogos únicos.</p>
+            <button class="btn-gerar" data-strategy="tira-cinco">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+
+          <div class="estrategia-card">
+            <h3>Bingo da Caixa</h3>
+            <p>Analisa possibilidades reais e cria jogos com máxima assertividade para acertar 15 pontos.</p>
+            <button class="btn-gerar" data-strategy="bingo">Gerar 10 Jogos</button>
+            <button class="btn-info">Saiba mais</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Histórico -->
+    <section id="historico">
+      <div class="container">
+        <h2>📋 Histórico de Apostas</h2>
+
+        <div class="stats-resumo">
+          <div class="stat-item">
+            <span class="stat-number" id="total-apostas">0</span>
+            <span class="stat-label">Total de Apostas</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="total-ganhos">R$ 0,00</span>
+            <span class="stat-label">Total em Ganhos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="total-investido">R$ 0,00</span>
+            <span class="stat-label">Total Investido</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="saldo-geral">R$ 0,00</span>
+            <span class="stat-label">Saldo Geral</span>
+          </div>
+        </div>
+
+        <div class="historico-controls">
+          <h3>Gerenciar Histórico</h3>
+          <button id="atualizar-resultados">Atualizar Resultados</button>
+          <button id="exportar-dados">Exportar Dados</button>
+          <button id="limpar-historico">Limpar Histórico</button>
+        </div>
+
+        <div class="historico-table-container">
+          <h3>Minhas Apostas</h3>
+          <div id="historico-content">
+            <div class="empty-state">
+              <p>Nenhuma aposta no histórico ainda.</p>
+              <p>Gere alguns jogos e salve-os no histórico para acompanhar seus resultados!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Performance -->
+    <section id="performance">
+      <div class="container">
+        <h2>📈 Performance de Acertos</h2>
+
+        <div class="performance-grid">
+          <div class="performance-card">
+            <h3>Resumo de Acertos</h3>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <span class="stat-number" id="acertos-15">0</span>
+                <span class="stat-label">15 Acertos</span>
+                <span class="stat-value" id="premio-15">R$ 0,00</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="acertos-14">0</span>
+                <span class="stat-label">14 Acertos</span>
+                <span class="stat-value" id="premio-14">R$ 0,00</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="acertos-13">0</span>
+                <span class="stat-label">13 Acertos</span>
+                <span class="stat-value" id="premio-13">R$ 0,00</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="acertos-12">0</span>
+                <span class="stat-label">12 Acertos</span>
+                <span class="stat-value" id="premio-12">R$ 0,00</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="acertos-11">0</span>
+                <span class="stat-label">11 Acertos</span>
+                <span class="stat-value" id="premio-11">R$ 0,00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal para Jogos Gerados -->
+  <div id="modal-jogos" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modal-title">Jogos Gerados</h2>
+        <button class="modal-close">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Jogos serão inseridos aqui -->
+      </div>
+      <div class="modal-footer">
+        <button id="salvar-historico" class="btn btn-primary">Salvar no Histórico</button>
+        <button id="exportar-jogos" class="btn btn-secondary">Exportar TXT</button>
+        <button class="btn-close btn btn-secondary">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div id="loading" class="loading-overlay">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p>Gerando jogos...</p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
